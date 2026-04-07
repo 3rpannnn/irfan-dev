@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Irfan Aprianto | Portofolio Teknik</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="aurora-canvas"></canvas>
+
+    <nav>
+        <div class="logo">IRFAN<span>.DEV</span></div>
+        <ul>
+            <li><a href="#about" data-en="About">Tentang</a></li>
+            <li><a href="#education" data-en="Education">Pendidikan</a></li>
+            <li><a href="#skills" data-en="Skills">Keahlian</a></li>
+            <li><a href="#projects" data-en="Projects">Proyek</a></li>
+            <li><a href="#achievements" data-en="Achievements">Prestasi</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button id="lang-toggle" class="btn-icon">EN</button>
+            <button id="theme-toggle" class="btn-icon"><i class="fa-solid fa-sun"></i></button>
+            <a href="CV_Irfan.pdf" class="btn-download" download><i class="fa-solid fa-file-arrow-down"></i> <span data-en="Download CV">Unduh CV</span></a>
+        </div>
+    </nav>
+
+    <header id="about" class="hero container">
+        <div class="hero-layout">
+            <div class="hero-image">
+                <img src="images/profil.jpg" alt="Muhammad Irfan Aprianto">
+            </div>
+            <div class="hero-content">
+                <h1>Muhammad Irfan Aprianto</h1>
+                <h2 class="subtitle" data-en="Electronics Engineering Student">Mahasiswa D4 Teknik Elektronika</h2>
+                <p class="description" data-en="Committed to developing technological innovations through team collaboration and technical excellence, aiming to make a real impact in the industrial world. Deeply interested in robotics, industrial automation, PID control, fuzzy logic, and IoT.">
+                    Berkomitmen untuk mengembangkan inovasi teknologi melalui kolaborasi tim dan keunggulan teknis, dengan tujuan memberikan kontribusi nyata di dunia industri. Memiliki minat mendalam dalam robotik, otomatisasi industri, kontrol PID, fuzzy logic, dan IoT.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary" data-en="View Portfolio">Lihat Portofolio</a>
+                    <a href="#contact" class="btn-secondary" data-en="Contact Me">Hubungi Saya</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="education" class="container bg-alt">
+        <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> <span data-en="Education History">Riwayat Pendidikan</span></h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3 data-en="Yogyakarta State University">Universitas Negeri Yogyakarta</h3>
+                    <p class="date" data-en="2023 - Present">2023 - Sekarang</p>
+                    <p class="degree" data-en="B.App.Sc in Electronics Engineering | GPA: 3.77">D4 Teknik Elektronika | IPK: 3,77</p>
+                    <p class="details" data-en="Relevant Courses: Computer Networks, IoT, Robotics, Intelligent Control Systems, Telemetry, Artificial Intelligence, PLC, Microcontrollers.">Mata Kuliah Relevan: Jaringan Komputer, IoT, Robotika, Sistem Kendali Cerdas, Telemetri, Kecerdasan Buatan, PLC, Mikrokontroler.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3 data-en="Vocational High School 1 Kademangan">SMKN 1 Kademangan</h3>
+                    <p class="date">2020 - 2023</p>
+                    <p class="degree" data-en="Computer and Network Engineering | Final Score: 86.4">Teknik Komputer dan Jaringan | Nilai Akhir: 86,4</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2 class="section-title"><i class="fa-solid fa-microchip"></i> <span data-en="Skills & Expertise">Keahlian & Keterampilan</span></h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3><i class="fa-solid fa-code"></i> <span data-en="Software">Perangkat Lunak</span></h3>
+                <div class="skill-tags">
+                    <span>Proteus</span><span>Arduino IDE</span><span>VS Code</span><span>Microsoft Office</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fa-solid fa-screwdriver-wrench"></i> <span data-en="Hardware & Tools">Perangkat Keras & Alat</span></h3>
+                <div class="skill-tags">
+                    <span data-en="Soldering">Solder</span><span>Multimeter</span><span data-en="Grinder">Gerinda</span><span data-en="Mechanical">Mekanikal</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fa-solid fa-lightbulb"></i> <span data-en="Soft Skills">Soft Skills</span></h3>
+                <div class="skill-tags">
+                    <span>Problem Solving</span><span data-en="HW-SW Integration">Integrasi HW-SW</span><span data-en="Teamwork">Kerja Tim</span><span data-en="Time Management">Manajemen Waktu</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container bg-alt">
+        <h2 class="section-title"><i class="fa-solid fa-robot"></i> <span data-en="Engineering Projects">Proyek Teknik</span></h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-image"><img src="images/krti.jpg" alt="Proyek KRTI"></div>
+                <div class="card-body">
+                    <span class="tag">KRTI 2023-2025</span>
+                    <h3 data-en="UNY Robotics Mechanical Team">Tim Mekanik Robotika UNY</h3>
+                    <p data-en="Development of Autonomous Multi-Agent Avionics System and Flying Wing Tricopter. Involved carbon fiber lamination, molding, and avionics component placement.">Pengembangan Autonomous Multi Agent Avionics System dan Flying Wing Tricopter. Melibatkan laminasi carbon fiber, molding, dan penempatan komponen avionik.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image"><img src="images/fuzzy.jpg" alt="Proyek Kipas Fuzzy"></div>
+                <div class="card-body">
+                    <span class="tag">Control System</span>
+                    <h3 data-en="Fuzzy Logic Fan">Kipas Angin Fuzzy Logic</h3>
+                    <p data-en="Implementation of Kalman Filter and Fuzzy Logic for adaptive fan speed control based on temperature.">Implementasi Kalman Filter dan Logika Fuzzy untuk kontrol adaptif kecepatan kipas berdasarkan suhu.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image"><img src="images/pid.jpg" alt="Proyek Seesaw PID"></div>
+                <div class="card-body">
+                    <span class="tag">PID Control</span>
+                    <h3>Balancing Seesaw</h3>
+                    <p data-en="Developed a seesaw with a ball in the center using ultrasonic sensors and servo motors optimized with the PID method.">Membuat jungkat-jungkit dengan bola di tengah menggunakan sensor ultrasonik dan motor servo dengan metode optimasi PID.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image"><img src="images/sampah.jpg" alt="Proyek Sampah CV"></div>
+                <div class="card-body">
+                    <span class="tag">Computer Vision</span>
+                    <h3 data-en="Automatic Waste Sorter">Pemilah Sampah Otomatis</h3>
+                    <p data-en="Smart prototype based on Computer Vision that sorts organic and inorganic waste.">Prototype cerdas berbasis Computer Vision yang memilah sampah organik dan anorganik.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="container">
+        <h2 class="section-title"><i class="fa-solid fa-trophy"></i> <span data-en="Achievements & Publications">Prestasi & Publikasi</span></h2>
+        
+        <div class="achievement-featured">
+            <div class="achievement-image">
+                <img src="images/mawapres.jpg" alt="Mahasiswa Berprestasi">
+            </div>
+            <div class="achievement-info">
+                <span class="tag" data-en="Year 2025">Tahun 2025</span>
+                <h3 data-en="Outstanding Student Award">Penghargaan Mahasiswa Berprestasi</h3>
+                <p class="highlight-text" data-en="Reasoning Field - Yogyakarta State University">Bidang Penalaran - Universitas Negeri Yogyakarta</p>
+                <p data-en="Awarded for active contribution, technological innovation, and dedication in developing impactful electronic engineering and robotics projects.">Dianugerahkan atas kontribusi aktif, inovasi teknologi, serta dedikasi dalam mengembangkan proyek-proyek teknik elektronika dan robotika yang berdampak.</p>
+            </div>
+        </div>
+
+        <div class="achievement-list">
+            <div class="achievement-item">
+                <div class="achievement-icon achievement-img-small">
+                    <img src="images/krti_medal.jpg" alt="Medal KRTI">
+                </div>
+                <div class="achievement-text">
+                    <h4 data-en="Runner-up of Indonesia Flying Robot Contest">Juara Harapan Kontes Robot Terbang Indonesia</h4>
+                    <p data-en="Year 2024">Tahun 2024</p>
+                </div>
+            </div>
+            <div class="achievement-item">
+                <div class="achievement-icon"><i class="fa-solid fa-book-journal-whills"></i></div>
+                <div class="achievement-text">
+                    <h4 data-en="Scientific Publication - Accredited National Journal (SINTA 3)">Publikasi Ilmiah - Jurnal Nasional Terakreditasi (SINTA 3)</h4>
+                    <p data-en="Implementation of Kalman Filter and Fuzzy Logic for Adaptive Fan Speed Control Based on Temperature (2025)">Implementasi Kalman Filter dan Logika Fuzzy untuk Kontrol Adaptif Kecepatan Kipas Berdasarkan Suhu (2025)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container bg-alt">
+        <h2 class="section-title text-center"><i class="fa-solid fa-envelope"></i> <span data-en="Let's Collaborate">Mari Berkolaborasi</span></h2>
+        <div class="contact-info">
+            <a href="mailto:justidohunter87@gmail.com" class="contact-item">
+                <i class="fa-solid fa-envelope"></i> justidohunter87@gmail.com
+            </a>
+            <a href="https://wa.me/6281233148001" target="_blank" class="contact-item">
+                <i class="fa-brands fa-whatsapp"></i> 081233148001
+            </a>
+            <a href="https://www.linkedin.com/in/muhammadirfanaprianto" target="_blank" class="contact-item">
+                <i class="fa-brands fa-linkedin"></i> <span data-en="LinkedIn Profile">LinkedIn Profil</span>
+            </a>
+            <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i> <span data-en="Blitar, East Java">Blitar, Jawa Timur</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><span data-en="&copy; 2026 - Muhammad Irfan Aprianto. Designed with precision & dedication.">&copy; 2026 - Muhammad Irfan Aprianto. Dirancang dengan presisi & dedikasi.</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
